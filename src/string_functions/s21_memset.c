@@ -1,0 +1,12 @@
+#include "s21_string.h"
+
+void *s21_memset(void *str, int c, s21_size_t n) {
+  char *memory = (char *)str;
+  s21_size_t index = 0;
+  while (index < n) {
+    *(memory + index) = c;
+    index++;
+  }
+
+  return str;
+}
