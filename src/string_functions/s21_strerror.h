@@ -1,4 +1,4 @@
-#include "s21_string.h"
+#include "s21_string_functions.h"
 
 #if defined(__APPLE__) || defined(__MACH__)
 #define ERROR_LIST_SIZE 106
