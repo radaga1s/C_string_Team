@@ -22,7 +22,7 @@ gcov_report: test
 	./$(TEST_EXEC)
 	gcov s21_string_functions.c
 	lcov -t "s21_string_functions" -o s21_string_functions.info -c -d .
-	genhtml -o report s21_string.info
+	genhtml -o report s21_string_functions.info
 
 .PHONY: all test clean gcov_report
 
