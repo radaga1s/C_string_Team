@@ -55,13 +55,13 @@ gcov_report: clean $(LIB_NAME) $(TEST_FILES)
 	$(CC) $(CFLAGS) $(TEST_FILES) $(SRC_FILES) $(TEST_FLAGS) -o $(TEST_EXEC)
 	./$(TEST_EXEC)
 	gcov $(SRC_FILES)
-	lcov -t "s21_string" -o s21_string.info -c -d .
+	lcov -t "s21_string" -o s21_string.info -c -d . --exclude "*/tests/*"
 	genhtml -o report s21_string.info
 	$(OPEN_CMD) report/index.html
 
 .PHONY: all test clean gcov_report
 
 clean:
-	rm -rf *.o $(LIB_NAME) $(TEST_EXEC) *.gcno *.gcda *.info report
+	rm -rf *.o $(LIB_NAME) $(TEST_EXEC) *.gcno *.gcda *.info report *.gcov
 
 rebuild: clean $(LIB_NAME)
