@@ -1,12 +1,12 @@
 #ifndef S21_TESTS_H_
 #define S21_TESTS_H_
 
-#include <check.h>
 #include <assert.h>
-#include <string.h>
-#include <wchar.h>
+#include <check.h>
 #include <ctype.h>
 #include <stdlib.h>
+#include <string.h>
+#include <wchar.h>
 
 #include "s21_string.h"
 

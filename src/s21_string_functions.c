@@ -1,6 +1,5 @@
-#include "s21_string.h"
-
 #include "s21_strerror.h"
+#include "s21_string.h"
 
 void *s21_memchr(const void *str, int c, s21_size_t n) {
   s21_size_t i;
@@ -101,8 +100,7 @@ char *s21_strerror(int errnum) {
 
 s21_size_t s21_strlen(const char *str) {
   s21_size_t len = 0;
-  for (; str[len]; len++)
-    ;
+  for (; str[len]; len++);
   return len;
 }
 
