@@ -2,7 +2,12 @@
 
 int main(void) {
   int number_failed = 0;
-
+  // sprintf functions test
+  Suite *s_sprintf = s21_sprintf_test();
+  
+  // sscanf functions test
+  Suite *s_sscanf = s21_sscanf_test();
+  
   // string functions tests
   Suite *s_to_strlen = test_to_strlen();
   Suite *s_to_memchr = test_to_memchr();
@@ -26,11 +31,6 @@ int main(void) {
   Suite *s_insert = s21_sharp_test_insert();
   Suite *s_trim = s21_sharp_test_trim();
 
-  // sscanf functions test
-  Suite *s_sscanf = s21_sscanf_test();
-
-  // sprintf functions test
-  Suite *s_sprintf = s21_sprintf_test();
 
   // create SRunner and add string functions suits
   SRunner *sr = srunner_create(s_to_strlen);

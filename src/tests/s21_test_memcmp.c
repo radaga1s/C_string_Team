@@ -15,8 +15,8 @@ START_TEST(test_memcmp_2) {
 END_TEST
 
 START_TEST(test_memcmp_3) {
-  char str1[] = "hello";
-  char str2[] = "hello";
+  char str1[100] = "hello";
+  char str2[100] = "hello";
   ck_assert_int_eq(memcmp(str1, str2, 14), s21_memcmp(str1, str2, 14));
 }
 END_TEST
@@ -36,8 +36,8 @@ START_TEST(test_memcmp_5) {
 END_TEST
 
 START_TEST(test_memcmp_6) {
-  char str1[] = "hello123";
-  char str2[] = "hello456";
+  char str1[100] = "hello123";
+  char str2[100] = "hello456";
   ck_assert_int_eq(memcmp(str1, str2, 10), s21_memcmp(str1, str2, 10));
 }
 END_TEST

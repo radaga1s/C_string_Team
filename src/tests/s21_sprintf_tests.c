@@ -123,17 +123,17 @@ START_TEST(test_s21_sprintf_u) {
   ck_assert_int_eq(result_custom, result_original);
 
   result_custom = s21_sprintf(buffer_custom, "%010u", 123);
-  result_original = sprintf(buffer_original, "%010u", 123);
+  result_original = sprintf(buffer_original, "%010u", (unsigned int)123);
   ck_assert_str_eq(buffer_custom, buffer_original);
   ck_assert_int_eq(result_custom, result_original);
 
   result_custom = s21_sprintf(buffer_custom, "%*u", 10, 123);
-  result_original = sprintf(buffer_original, "%*u", 10, 123);
+  result_original = sprintf(buffer_original, "%*u", 10, (unsigned int)123);
   ck_assert_str_eq(buffer_custom, buffer_original);
   ck_assert_int_eq(result_custom, result_original);
 
   result_custom = s21_sprintf(buffer_custom, "%.5u", 123);
-  result_original = sprintf(buffer_original, "%.5u", 123);
+  result_original = sprintf(buffer_original, "%.5u", (unsigned int)123);
   ck_assert_str_eq(buffer_custom, buffer_original);
   ck_assert_int_eq(result_custom, result_original);
 }

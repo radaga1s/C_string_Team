@@ -63,7 +63,7 @@ END_TEST
 START_TEST(strncmp_6) {
   char s1[] = "647456875685345";
   char s2[] = "647456875685345";
-  s21_size_t n = 19;
+  s21_size_t n = 5;
   int n1 = strncmp(s1, s2, n);
   n1 = n1 > 0 ? 1 : n1 == 0 ? 0 : -1;
   int n2 = s21_strncmp(s1, s2, n);

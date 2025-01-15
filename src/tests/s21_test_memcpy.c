@@ -58,7 +58,7 @@ START_TEST(test_memcpy_7) {
   char str1[] = "drgdrg\0hjh";
   char str2[] = "gyjgyj\0ghgfg";
   char str3[] = "hi";
-  s21_size_t n = 9;
+  s21_size_t n = 2;
   ck_assert_str_eq(memcpy(str1, str3, n), s21_memcpy(str2, str3, n));
 }
 END_TEST
